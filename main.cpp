@@ -16,7 +16,7 @@ string answer;
 int main()
 {
 	vector<string> words;
-	ifstream file("Wordle/words.txt");
+	ifstream file("words.txt");
 	if (!file)
 	{
 		cout << "Error opening file";
