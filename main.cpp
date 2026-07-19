@@ -43,7 +43,7 @@ int main()
 		do
 		{
 			cout << "Enter Guess " << i << ": ";
-			cin >> guess;
+			getline(cin, guess);
 			//Convert input to all lowercase
 			for (int i=0; i < 5; i++)
 				guess[i] = tolower(guess[i]);
