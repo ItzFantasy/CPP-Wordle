@@ -80,7 +80,7 @@ void check(string guess)
 {
 	for (int i=0; i < 5; i++)
 	{
-		cout << "\t| " << (toupper(guess[i])) << " |";
+		cout << "\t| " << static_cast<char>(toupper(guess[i])) << " |";
 	}
 	cout << "\n";
 	cout << "\t--------------------------------------" << "\n";
